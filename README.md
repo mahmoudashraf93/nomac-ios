@@ -32,7 +32,7 @@ Check is offline. Review the printed manifest and file contents. Name and patter
 
 Supply NOMAC_API_KEY at runtime through your secret manager, preferably as a managed HTTP credential restricted to nomac.app. Permit HTTPS to that host. Keep credentials out of the repository, shell history and prompt. Builds and UI interactions are processed remotely and can appear in recordings.
 
-After approval, run in a persistent terminal. Replace FINGERPRINT with the check output. The example requests a 20 US cent session cap. The helper accepts 2–100 cents and passes the cap to the provider. Check current pricing first.
+For a requested run with source upload authorized, follow the [task budget in SKILL.md](SKILL.md). No budget prompt is needed through US$3.00 total, including retries. Run in a persistent terminal. Replace FINGERPRINT with the check output. The example requests a 20 US cent session cap. The helper accepts 2–100 cents and passes the cap to the provider. Check current pricing first.
 
 ```bash
 phone credits
